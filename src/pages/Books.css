@@ -1,0 +1,181 @@
+.books-page {
+  width: min(100% - 2rem, 900px);
+  margin: clamp(2rem, 6vw, 4.5rem) auto;
+}
+
+.books-header,
+.book-detail-header {
+  margin-bottom: 1.75rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  background:
+    radial-gradient(ellipse at 92% 8%, rgba(205, 178, 119, 0.12), transparent 42%),
+    linear-gradient(145deg, #1a241e, #151b17 72%);
+}
+
+.books-eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.books-header h1,
+.book-detail-header h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+.books-header > p:last-child,
+.book-author {
+  margin: 0.5rem 0 0;
+  color: var(--color-muted);
+}
+
+.book-list {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.book-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: rgba(24, 32, 27, 0.72);
+}
+
+.book-details {
+  min-width: 0;
+}
+
+.book-details h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.book-title-link {
+  color: var(--color-text);
+  text-decoration-color: transparent;
+  text-underline-offset: 0.2em;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.book-title-link:hover,
+.book-title-link:focus-visible {
+  color: var(--color-accent-soft);
+  text-decoration-color: currentColor;
+}
+
+.book-details p {
+  margin: 0.2rem 0 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.book-date {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.15rem;
+  color: var(--color-text);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.book-date span {
+  color: var(--color-muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.book-page {
+  max-width: 760px;
+}
+
+.books-back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--color-accent-soft);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.books-back-link:hover,
+.books-back-link:focus-visible {
+  color: var(--color-text);
+}
+
+.book-detail-header {
+  margin-bottom: 1.25rem;
+}
+
+.book-detail-header .book-date {
+  align-items: flex-start;
+  margin-top: 1.5rem;
+}
+
+.book-review,
+.book-review-message {
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  background: rgba(24, 32, 27, 0.72);
+  color: var(--color-text);
+  line-height: 1.8;
+}
+
+.book-review h2,
+.book-review h3 {
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.book-review h2 {
+  margin-top: 2rem;
+  font-size: 1.8rem;
+}
+
+.book-review a {
+  color: var(--color-accent-soft);
+  text-decoration-color: rgba(208, 183, 127, 0.45);
+  text-underline-offset: 0.2em;
+}
+
+.book-review a:hover {
+  color: var(--color-text);
+  text-decoration-color: var(--color-accent);
+}
+
+.book-review p {
+  color: var(--color-text);
+}
+
+.book-review img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+  border-radius: 0.75rem;
+}
+
+.book-review-message {
+  color: var(--color-muted);
+}

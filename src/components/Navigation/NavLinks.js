@@ -9,7 +9,7 @@ const NavLinks = () => {
         <NavLink to="/">Home</NavLink>
       </li>
       <li>
-        <NavLink to="/Blogs">Blogs</NavLink>
+        <NavLink to="/Books">Books</NavLink>
       </li>
     </ul>
   );

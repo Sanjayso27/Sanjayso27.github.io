@@ -1,0 +1,196 @@
+[
+  {
+    "slug": "the-correspondent",
+    "reviewSlug": "the-correspondent",
+    "title": "The Correspondent",
+    "author": "Virginia Evans",
+    "dateRead": "2026-11-24",
+    "rating": 5
+  },
+  {
+    "slug": "dark-matter",
+    "title": "Dark Matter",
+    "author": "Blake Crouch",
+    "dateRead": "2026-11-20",
+    "rating": 4
+  },
+  {
+    "slug": "the-stationery-shop",
+    "reviewSlug": "the-stationery-shop",
+    "title": "The Stationery Shop",
+    "author": "Marjan Kamali",
+    "dateRead": "2026-11-12",
+    "rating": 5
+  },
+  {
+    "slug": "the-lion-women-of-tehran",
+    "reviewSlug": "the-lion-women-of-tehran",
+    "title": "The Lion Women of Tehran",
+    "author": "Marjan Kamali",
+    "dateRead": "2026-11-09",
+    "rating": 5
+  },
+  {
+    "slug": "as-long-as-the-lemon-trees-grow",
+    "reviewSlug": "as-long-as-the-lemon-trees-grow",
+    "title": "As Long as the Lemon Trees Grow",
+    "author": "Zoulfa Katouh",
+    "dateRead": "2026-11-05",
+    "rating": 5
+  },
+  {
+    "slug": "the-book-thief",
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "dateRead": "2026-11-02",
+    "rating": 4
+  },
+  {
+    "slug": "anxious-people",
+    "title": "Anxious People",
+    "author": "Fredrik Backman",
+    "dateRead": "2026-10-31",
+    "rating": 4
+  },
+  {
+    "slug": "a-thousand-splendid-suns",
+    "reviewSlug": "a-thousand-splendid-suns",
+    "title": "A Thousand Splendid Suns",
+    "author": "Khaled Hosseini",
+    "dateRead": "2026-10-24",
+    "rating": 5
+  },
+  {
+    "slug": "the-kite-runner",
+    "reviewSlug": "the-kite-runner",
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "dateRead": "2026-10-21",
+    "rating": 5
+  },
+  {
+    "slug": "to-kill-a-mockingbird",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "dateRead": "2026-10-16",
+    "rating": 4
+  },
+  {
+    "slug": "the-house-in-the-cerulean-sea",
+    "title": "The House in the Cerulean Sea",
+    "author": "T.J. Klune",
+    "dateRead": "2026-10-12",
+    "rating": 4
+  },
+  {
+    "slug": "my-friends",
+    "title": "My Friends",
+    "author": "Fredrik Backman",
+    "dateRead": "2025-12-25",
+    "rating": 3
+  },
+  {
+    "slug": "mistborn-the-final-empire",
+    "reviewSlug": "mistborn-the-final-empire",
+    "title": "Mistborn: The Final Empire",
+    "author": "Brandon Sanderson",
+    "dateRead": "2025-06-15",
+    "rating": 5
+  },
+  {
+    "slug": "remarkably-bright-creatures",
+    "reviewSlug": "remarkably-bright-creatures",
+    "title": "Remarkably Bright Creatures",
+    "author": "Shelby Van Pelt",
+    "dateRead": "2024-12",
+    "rating": 5
+  },
+  {
+    "slug": "a-man-called-ove",
+    "reviewSlug": "a-man-called-ove",
+    "title": "A Man Called Ove",
+    "author": "Fredrik Backman",
+    "dateRead": "2024-07-10",
+    "rating": 5
+  },
+  {
+    "slug": "project-hail-mary",
+    "reviewSlug": "project-hail-mary",
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "dateRead": "2024-06",
+    "rating": 5
+  },
+  {
+    "slug": "the-hunger-games",
+    "reviewSlug": "the-hunger-games",
+    "title": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "dateRead": "2023-02-10",
+    "rating": 5
+  },
+  {
+    "slug": "the-fault-in-our-stars",
+    "reviewSlug": "the-fault-in-our-stars",
+    "title": "The Fault in Our Stars",
+    "author": "John Green",
+    "dateRead": "2023-01-10",
+    "rating": 5
+  },
+  {
+    "slug": "harry-potter-and-the-deathly-hallows",
+    "reviewSlug": "harry-potter-and-the-deathly-hallows",
+    "title": "Harry Potter and the Deathly Hallows",
+    "author": "J.K. Rowling",
+    "dateRead": "2022-12-25",
+    "rating": 5
+  },
+  {
+    "slug": "harry-potter-and-the-half-blood-prince",
+    "reviewSlug": "harry-potter-and-the-half-blood-prince",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "author": "J.K. Rowling",
+    "dateRead": "2022-12-23",
+    "rating": 5
+  },
+  {
+    "slug": "harry-potter-and-the-order-of-the-phoenix",
+    "reviewSlug": "harry-potter-and-the-order-of-the-phoenix",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "author": "J.K. Rowling",
+    "dateRead": "2022-12-20",
+    "rating": 5
+  },
+  {
+    "slug": "harry-potter-and-the-goblet-of-fire",
+    "reviewSlug": "harry-potter-and-the-goblet-of-fire",
+    "title": "Harry Potter and the Goblet of Fire",
+    "author": "J.K. Rowling",
+    "dateRead": "2022-12-17",
+    "rating": 5
+  },
+  {
+    "slug": "harry-potter-and-the-prisoner-of-azkaban",
+    "reviewSlug": "harry-potter-and-the-prisoner-of-azkaban",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J.K. Rowling",
+    "dateRead": "2022-12-14",
+    "rating": 5
+  },
+  {
+    "slug": "harry-potter-and-the-chamber-of-secrets",
+    "reviewSlug": "harry-potter-and-the-chamber-of-secrets",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J.K. Rowling",
+    "dateRead": "2022-12-10",
+    "rating": 5
+  },
+  {
+    "slug": "harry-potter-and-the-philosophers-stone",
+    "reviewSlug": "harry-potter-and-the-philosophers-stone",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "dateRead": "2022-12-05",
+    "rating": 5
+  }
+]

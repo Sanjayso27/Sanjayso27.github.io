@@ -11,7 +11,7 @@ import "./Home.css";
 const hobbies = [
   {
     title: "Reading",
-    description: "Books, notes, and reviews",
+    description: "My reading history and reviews",
     icon: FaBookOpen,
     links: [
       {
@@ -53,16 +53,6 @@ const hobbies = [
 const Home = () => (
   <main className="home-page">
     <div className="home-content">
-      <section className="hero" aria-labelledby="personal-quote">
-        <p className="hero-eyebrow">A PERSONAL REMINDER</p>
-        <blockquote className="hero-quote" id="personal-quote">
-          <span className="quote-mark" aria-hidden="true">
-            “
-          </span>
-          Fighting my bad habits and trying to be a better version of myself.
-        </blockquote>
-      </section>
-
       <section className="hobbies" aria-labelledby="hobbies-title">
         <div className="section-heading">
           <p className="section-eyebrow">OFF THE CLOCK</p>

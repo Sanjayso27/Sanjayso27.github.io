@@ -1,6 +1,5 @@
 .home-page {
-  min-height: calc(100vh - 7rem);
-  padding: clamp(2.5rem, 7vw, 5.5rem) 1.25rem 5rem;
+  padding: clamp(2.5rem, 7vw, 5.5rem) 1.25rem 3rem;
 }
 
 .home-content {
@@ -8,21 +7,8 @@
   margin: 0 auto;
 }
 
-.hero {
-  position: relative;
-  overflow: hidden;
-  padding: clamp(2rem, 7vw, 4.5rem);
-  border: 1px solid var(--color-border);
-  border-radius: 2rem;
-  background:
-    radial-gradient(ellipse at 92% 8%, rgba(205, 178, 119, 0.13), transparent 42%),
-    linear-gradient(145deg, #1a241e, #151b17 72%);
-  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.2);
-}
-
-.hero-eyebrow,
 .section-eyebrow {
-  margin: 0 0 1.25rem;
+  margin: 0 0 0.5rem;
   color: var(--color-accent);
   font-size: 0.75rem;
   font-weight: 700;
@@ -30,28 +16,8 @@
   text-transform: uppercase;
 }
 
-.hero-quote {
-  max-width: 17ch;
-  margin: 0;
-  color: var(--color-text);
-  font-family: var(--font-display);
-  font-size: clamp(2.5rem, 7vw, 4.7rem);
-  font-weight: 400;
-  letter-spacing: -0.045em;
-  line-height: 1.08;
-}
-
-.quote-mark {
-  display: block;
-  margin-bottom: 0.65rem;
-  color: var(--color-accent);
-  font-family: var(--font-display);
-  font-size: 4.5rem;
-  line-height: 0.7;
-}
-
 .hobbies {
-  padding-top: clamp(3rem, 7vw, 5rem);
+  padding-top: 0;
 }
 
 .section-heading {
@@ -65,10 +31,6 @@
   font-size: clamp(2rem, 5vw, 2.8rem);
   font-weight: 400;
   letter-spacing: -0.03em;
-}
-
-.section-eyebrow {
-  margin-bottom: 0.5rem;
 }
 
 .hobby-grid {
