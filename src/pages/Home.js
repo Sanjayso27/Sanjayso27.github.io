@@ -52,16 +52,16 @@ const Home = () => {
       <section id="Contact">
         <h1>Contact</h1>
         <div className="icons">
-          <a href="mailto: sanjaykannu27@gmail.com" target="_blank">
+          <a href="mailto: sanjaykannu27@gmail.com" target="_blank" rel="noreferrer">
             <FaEnvelope size={60}/>
           </a>
-          <a href="https://www.linkedin.com/in/sanjay-sukumaran-8329251a7/" target="_blank">
+          <a href="https://www.linkedin.com/in/sanjay-sukumaran-8329251a7/" target="_blank" rel="noreferrer">
             <FaLinkedin size={60}/>
           </a>
-          <a href="https://github.com/Sanjayso27" target="_blank">
+          <a href="https://github.com/Sanjayso27" target="_blank" rel="noreferrer">
             <FaGithub  size={60}/>
           </a>
-          <a href="https://www.facebook.com/sanjay.sukumaran.750/" target="_blank">
+          <a href="https://www.facebook.com/sanjay.sukumaran.750/" target="_blank" rel="noreferrer">
             <FaFacebook size={60}/>
           </a>
         </div>

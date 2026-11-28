@@ -3,7 +3,6 @@ import React from "react";
 import {
   BrowserRouter as Router,
   Route,
-  Navigate,
   Routes,
 } from "react-router-dom";
 import MainNavigation from "./components/Navigation/MainNavigation";
