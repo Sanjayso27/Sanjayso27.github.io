@@ -1,32 +1,36 @@
-@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2&family=Comforter&family=Roboto:wght@300&display=swap');
 .menu-btn {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    width: 4rem;
-    height: 3rem;
-    margin-right: 2rem;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0.7rem;
     cursor: pointer;
-    z-index: 100;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
 }
 
 .menu-btn span{
     display: block;
-    width: 3rem;
-    height: 2.5px;
-    background: white;
+    width: 100%;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--color-text);
 }
 
 .title {
-    color: white;
+    flex: 1;
+    margin: 0;
+    text-align: center;
 }
 
 .title a {
     text-decoration: none;
-    font-family: 'Comforter', cursive;
-    color: white;
-    font-size: 45px;
-    margin: 10px 50px;
+    font-family: var(--font-display);
+    color: var(--color-text);
+    font-size: 1.8rem;
+    letter-spacing: -0.04em;
 }
 
 .header-nav {
@@ -35,29 +39,24 @@
 
 .drawer-nav {
     height: 100%;
+    padding: 5rem 1rem 2rem;
 }
 
-.drawer-nav a{
-    text-decoration: none;
-    color: white;
-    font-size: 20px;
+.drawer-nav .nav-links {
+    align-items: stretch;
 }
 
 @media (min-width: 768px){
     .menu-btn {
         display: none;
     }
+
+    .title {
+        flex: 0 0 auto;
+        text-align: left;
+    }
+
     .header-nav {
         display: block;
-    }
-
-    .header-nav a{
-        text-decoration: none;
-        color: white;
-        font-size: 20px;
-    }
-
-    .header-nav a:active{
-        color: gray;
     }
 }

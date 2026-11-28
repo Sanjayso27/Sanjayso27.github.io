@@ -1,80 +1,167 @@
-@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2&family=Roboto:wght@300&display=swap');
-.container {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+.home-page {
+  min-height: calc(100vh - 7rem);
+  padding: clamp(2.5rem, 7vw, 5.5rem) 1.25rem 5rem;
 }
 
-h1 {
-    color: rgb(152, 166, 173);
-    font-family: 'Baloo Bhai 2', cursive;
+.home-content {
+  width: min(100%, 900px);
+  margin: 0 auto;
 }
 
-img {
-    padding: 10px 5px;
-    margin: 45px 34px;
-    width: 200px;
-    height: 200px;
-    border-radius: 50%;
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2rem, 7vw, 4.5rem);
+  border: 1px solid var(--color-border);
+  border-radius: 2rem;
+  background:
+    radial-gradient(ellipse at 92% 8%, rgba(205, 178, 119, 0.13), transparent 42%),
+    linear-gradient(145deg, #1a241e, #151b17 72%);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.2);
 }
 
-.info p {
-    color: white;
-    font-family: 'Baloo Bhai 2', cursive;
-    font-size: 1.25rem;
+.hero-eyebrow,
+.section-eyebrow {
+  margin: 0 0 1.25rem;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
 }
 
-.info li{
-    color: white;
-    font-family: 'Baloo Bhai 2', cursive;
-    font-size: 1.25rem;
+.hero-quote {
+  max-width: 17ch;
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 7vw, 4.7rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
 }
 
-.addInfo {
-    display: flex;
+.quote-mark {
+  display: block;
+  margin-bottom: 0.65rem;
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: 4.5rem;
+  line-height: 0.7;
 }
 
-.education {
-    margin: auto;
+.hobbies {
+  padding-top: clamp(3rem, 7vw, 5rem);
 }
 
-.education p{
-    font-size: 1rem;
-    margin: 5px 0px;
-    color:rgb(152, 166, 173)
+.section-heading {
+  margin-bottom: 1.5rem;
 }
 
-.education ul{
-    list-style: none;
+.section-heading h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 400;
+  letter-spacing: -0.03em;
 }
 
-#Contact{
-    margin-top: 15vh;
+.section-eyebrow {
+  margin-bottom: 0.5rem;
 }
 
-.icons{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
 }
 
-.icons a{
-    margin: 5px;
+.hobby-card {
+  min-height: 205px;
+  padding: 1.4rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem;
+  background: linear-gradient(150deg, var(--color-surface), #151b17);
+  transition:
+    border-color 180ms ease,
+    transform 180ms ease,
+    background-color 180ms ease;
 }
 
-section#Contact h1{
-    max-width: 91px;
-    margin: auto;
-    font-size: 2rem;
+.hobby-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(205, 178, 119, 0.55);
 }
 
-@media (min-width: 768px) {
-    .container{
-        flex-direction: row;
-    }
-    p{
-        font-size: 1.5rem;
-    }
+.hobby-icon {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border: 1px solid rgba(205, 178, 119, 0.25);
+  border-radius: 0.9rem;
+  background: rgba(205, 178, 119, 0.09);
+  color: var(--color-accent);
+  font-size: 1.15rem;
+}
+
+.hobby-card h2 {
+  margin: 1rem 0 0.25rem;
+  color: var(--color-text);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.hobby-card > p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.hobby-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.15rem;
+}
+
+.hobby-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-accent-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    color 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease;
+}
+
+.hobby-link:hover {
+  border-color: var(--color-accent);
+  background: rgba(205, 178, 119, 0.1);
+  color: var(--color-text);
+}
+
+.hobby-link svg {
+  font-size: 0.7rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hobby-card,
+  .hobby-link {
+    transition: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .hobby-grid {
+    grid-template-columns: 1fr;
+  }
 }

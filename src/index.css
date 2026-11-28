@@ -1,21 +1,51 @@
-@import url('https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap");
 
-* {
+:root {
+  --color-background: #111713;
+  --color-surface: #1b241e;
+  --color-border: #2c3930;
+  --color-text: #f0f1e9;
+  --color-muted: #a4afa5;
+  --color-accent: #d0b77f;
+  --color-accent-soft: #e6d6ad;
+  --font-body: "DM Sans", sans-serif;
+  --font-display: "DM Serif Display", Georgia, serif;
+
   box-sizing: border-box;
+  color-scheme: dark;
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
 }
 
 html {
-  font-family: 'Open Sans', sans-serif;
+  min-width: 320px;
+  background: var(--color-background);
 }
 
 body {
+  min-width: 320px;
+  min-height: 100vh;
   margin: 0;
-  background: hsla(231, 15%, 18%, 1)
+  background:
+    radial-gradient(ellipse at 50% -18rem, rgba(91, 117, 94, 0.17), transparent 48rem),
+    var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
 }
 
-.center {
-  text-align: center;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+a {
+  color: inherit;
+}
+
+::selection {
+  background: rgba(208, 183, 127, 0.35);
+  color: var(--color-text);
 }

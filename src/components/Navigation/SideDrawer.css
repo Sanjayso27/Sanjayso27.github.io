@@ -2,10 +2,11 @@
     position: fixed;
     left: 0;
     top: 0;
-    z-index: 100;
+    z-index: 30;
     height: 100vh;
-    width: 40%;
-    background: hsla(231, 15%, 18%, 1);
-    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.26);
+    width: min(20rem, 86vw);
+    border-right: 1px solid var(--color-border);
+    background: var(--color-surface);
+    box-shadow: 18px 0 50px rgba(0, 0, 0, 0.35);
   }
   
