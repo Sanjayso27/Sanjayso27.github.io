@@ -1,0 +1,22 @@
+.reviews {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem;
+  color: white;
+  line-height: 1.7;
+}
+
+.reviews a {
+  color: rgb(152, 166, 173);
+}
+
+/* override the round profile-photo style from Home.css */
+.reviews img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+  padding: 0;
+  border-radius: 0;
+}
