@@ -30,18 +30,18 @@ Isabelle continues moving downed Allied flyers across the mountains, encouraging
 
 After an escape, she gets support from the British consulate, and they continue helping more people. Isabelle reconnects with Gaetan, but she tries to maintain some distance because she knows that being close to her can put him in danger.
 
-During one escape, Isabelle brings a downed American flyer to Carriveau and hides him in Vianne's house. The Germans eventually find evidence of movement in the barn and search it, but they cannot find the flyer. Vianne becomes angry at Isabelle for putting the family at such a great risk. Isabelle had already been angry at Vianne for telling her harsh words, which she regretted afterward.
+During one escape, Isabelle brings a downed Allied pilot to Carriveau and hides him in the secret space beneath Vianne's barn. Beck comes to search the property. Vianne becomes angry at Isabelle for putting the family at such a great risk. Isabelle apologizes for not considering the danger to Vianne and Sophie.
 
-Captain Beck comes to the barn and begins searching. Vianne shoots him to protect the people in danger and the two sisters decide to bury his body.
+When Beck begins searching the barn, Vianne hits him in the head with a shovel, killing him. Beck's gun goes off during the attack and wounds Isabelle. Gaetan helps remove the body and nurses Isabelle back to health.
 
-Vianne helps Isabelle leave and asks the people helping them to take care of her sister. It shows the caring side of Vianne, and it is another moment where both sisters understand that they need to protect one another.
+Isabelle returns to escorting pilots and is eventually caught. She is interrogated and sent to a labor camp in Germany. Her father, Julien, confesses to being the Nightingale to protect her, and the Nazis execute him.
 
-Isabelle returns to her work and is eventually caught. She is interrogated and taken away under harsh conditions, while Vianne continues trying to protect Jewish children and create false documents. Their father is involved in the Resistance and is executed for helping.
+While Isabelle is fighting through France, Rachel and her family are taken by the Germans. Rachel's daughter Sarah is killed, Rachel is deported, and Vianne adopts Rachel's son Ari and renames him Daniel to hide his Jewish identity. Vianne later helps protect more Jewish children with forged identities.
 
-Vianne is arrested and sent away because of her work. Rachel and her family are taken by the Germans, and Vianne is left with the grief of not being able to save everyone. Sophie is not lost, but Vianne is separated from her daughter during the war.
+After Beck leaves, Von Richter is billeted in Vianne's house and rapes and abuses Vianne. Vianne becomes pregnant with his child. Antoine returns after the war, and Vianne raises the baby as his son while keeping Von Richter's identity secret.
 
-Isabelle is deported to a concentration camp. The conditions are extremely harsh: the camp is unhygienic, the prisoners receive very little food, and they are marched around in inadequate clothing and shoes. Isabelle tries to survive by motivating the people around her and talking with her fellow prisoners.
+Isabelle survives the labor camp until it is liberated and returns to Carriveau in poor health. She sees Gaetan once more and dies in his arms. Vianne cares for Isabelle through her final days.
 
-Vianne survives and tries to find her way back to her family after the war. Isabelle becomes very ill in the camp and dies soon after, with Gaetan and Vianne left to remember her courage.
+The story later returns to 1995, where Vianne is an elderly woman living in Oregon. She receives an invitation to a reunion in Paris honoring the Nightingale and attends with her son Julien. She meets Ari, now grown, and finds peace with the memories of her sister and the war.
 
 Overall, I thought this was a good read. It was difficult to read because of the descriptions of wartime hardship and atrocity, but it gave a vivid fictional depiction of what life was like in occupied France during World War II. I would rate *The Nightingale* 4.75 out of 5 stars.
