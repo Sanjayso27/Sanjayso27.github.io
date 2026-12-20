@@ -19,6 +19,11 @@ const formatDateRead = (dateRead) => {
   return new Intl.DateTimeFormat("en-US", options).format(date);
 };
 
+const formatRating = (rating) => {
+  if (!Number.isFinite(rating)) return null;
+  return `${rating.toFixed(rating % 1 === 0 ? 0 : 2).replace(/0$/, "")} / 5`;
+};
+
 const sortedBooks = [...books].sort(
   (first, second) => getDateValue(second.dateRead) - getDateValue(first.dateRead)
 );
@@ -85,9 +90,17 @@ const BookDetail = ({ book }) => (
       <p className="books-eyebrow">BOOK REVIEW</p>
       <h1>{book.title}</h1>
       <p className="book-author">{book.author}</p>
-      <div className="book-date">
-        <span>Read</span>
-        <strong>{formatDateRead(book.dateRead)}</strong>
+      <div className="book-detail-meta">
+        <div className="book-date">
+          <span>Read</span>
+          <strong>{formatDateRead(book.dateRead)}</strong>
+        </div>
+        {book.rating != null && (
+          <div className="book-rating">
+            <span>Rating</span>
+            <strong>{formatRating(book.rating)}</strong>
+          </div>
+        )}
       </div>
     </header>
     {book.reviewSlug ? (

@@ -1,5 +1,27 @@
 [
   {
+    "slug": "the-nightingale",
+    "reviewSlug": "the-nightingale",
+    "title": "The Nightingale",
+    "author": "Kristin Hannah",
+    "dateRead": "2026-12-20",
+    "rating": 4.75
+  },
+  {
+    "slug": "flowers-for-algernon",
+    "title": "Flowers for Algernon",
+    "author": "Daniel Keyes",
+    "dateRead": "2026-12-13",
+    "rating": 3
+  },
+  {
+    "slug": "born-a-crime",
+    "title": "Born a Crime: Stories from a South African Childhood",
+    "author": "Trevor Noah",
+    "dateRead": "2026-12-05",
+    "rating": 5
+  },
+  {
     "slug": "the-correspondent",
     "reviewSlug": "the-correspondent",
     "title": "The Correspondent",
