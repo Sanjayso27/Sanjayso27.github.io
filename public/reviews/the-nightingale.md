@@ -32,32 +32,16 @@ After an escape, she gets support from the British consulate, and they continue 
 
 During one escape, Isabelle brings a downed American flyer to Carriveau and hides him in Vianne's house. The Germans eventually find evidence of movement in the barn and search it, but they cannot find the flyer. Vianne becomes angry at Isabelle for putting the family at such a great risk. Isabelle had already been angry at Vianne for telling her harsh words, which she regretted afterward.
 
-Captain Beck comes to the barn and begins searching. Isabelle knows that she has to make a choice, so she shoots the captain and he dies. Vianne and Isabelle work together to stop the bleeding and hide what has happened. Vianne stitches a wound and helps Isabelle, then they decide to bury Captain Beck's body and move Isabelle to a safer place.
+Captain Beck comes to the barn and begins searching. Vianne shoots him to protect the people in danger and the two sisters decide to bury his body.
 
-Vianne accompanies Isabelle until they reach the free zone and asks the people helping Isabelle to take care of her. It shows the caring side of Vianne, and it is another moment where both sisters understand that they need to protect one another.
+Vianne helps Isabelle leave and asks the people helping them to take care of her sister. It shows the caring side of Vianne, and it is another moment where both sisters understand that they need to protect one another.
 
-Isabelle returns to her work and waits for interrogation or arrest. When she is eventually caught, she is treated harshly in prison. The conditions are cold and difficult, with little food or firewood. She keeps her faith and continues trying to help people whenever she can.
+Isabelle returns to her work and is eventually caught. She is interrogated and taken away under harsh conditions, while Vianne continues trying to protect Jewish children and create false documents. Their father is involved in the Resistance and is executed for helping.
 
-Vianne is also involved in saving Jewish children. She asks for help convincing mothers to give up their children so that the children can be saved, and she works to hide them and find families who can protect them. She also helps create false documents and tries to determine which families should receive the children.
+Vianne is arrested and sent away because of her work. Rachel and her family are taken by the Germans, and Vianne is left with the grief of not being able to save everyone. Sophie is not lost, but Vianne is separated from her daughter during the war.
 
-Vianne continues helping, and she is able to save many Jewish children. They try to enjoy what good moments they can together, even though they have very little freedom or luxury during the war.
+Isabelle is deported to a concentration camp. The conditions are extremely harsh: the camp is unhygienic, the prisoners receive very little food, and they are marched around in inadequate clothing and shoes. Isabelle tries to survive by motivating the people around her and talking with her fellow prisoners.
 
-Soon the children and families are separated again, and Vianne's work continues. She eventually faces her own danger. Isabelle is caught during an operation and becomes close to learning the full truth about her father and the role he had in helping with false documents. Vianne and Isabelle begin to understand that their father had been helping the Resistance in his own way, even if they had previously thought he did not care about them.
+Vianne survives and tries to find her way back to her family after the war. Isabelle becomes very ill in the camp and dies soon after, with Gaetan and Vianne left to remember her courage.
 
-Vianne sees how cruel the French and German officers can be. Rachel and her family are taken toward the Holocaust, and Vianne tries desperately to help. She is also assaulted by a French officer, Daniel is taken away, and Sophie is lost. These moments leave Vianne with a great deal of guilt and grief, but she continues to protect others.
-
-Their father tries to help, and he writes letters explaining that he regrets the past and is sorry for everything. Vianne understands that he is trying to do something to save Isabelle, but he is executed for his role in the Resistance.
-
-Isabelle is deported to a concentration camp. The conditions are extremely harsh: the camp is unhygienic, the prisoners receive very little food, and they are marched between places with inadequate clothing and shoes. Isabelle tries to survive by motivating the people around her and talking with her fellow prisoners.
-
-Even there, Isabelle refuses to lose hope completely. She remembers the purpose behind everything she has done and continues trying to encourage others.
-
-Vianne also survives and keeps helping Jewish children after the war. She tries to find out what happened to Isabelle and hopes that she can return home.
-
-Isabelle eventually gets back to Carriveau in very poor health. She dies in Vianne's arms. Gaetan also returns, but the reunion happens too late. Vianne thinks about the family, the hardships they endured, and how much Sophie and Rachel are missed.
-
-After the war, Daniel is also taken because of the Holocaust, and that is another painful moment for Vianne. She carries these memories with her.
-
-The story later moves to 1995, where an elderly Vianne looks back on everything that happened. She remembers Isabelle and honors her courage, determination, and willingness to do whatever was possible to resist. At the gathering for the nightingale, Vianne speaks about her sister and recognizes the sacrifices made by families and survivors.
-
-Julian also learns about Isabelle's story and understands the hidden side of his family. Overall, I thought this was a good read. It was difficult to read because of the descriptions of wartime hardship and atrocity, but it gave a vivid fictional depiction of what life was like in occupied France during World War II. I would rate *The Nightingale* 4.75 out of 5 stars.
+Overall, I thought this was a good read. It was difficult to read because of the descriptions of wartime hardship and atrocity, but it gave a vivid fictional depiction of what life was like in occupied France during World War II. I would rate *The Nightingale* 4.75 out of 5 stars.
